@@ -1,59 +1,137 @@
-# CountryWeatherApp
+# 🌍 Country & Weather App (Angular)
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 21.2.5.
+## 📌 Overview
 
-## Development server
+This is a simple Angular application that allows users to:
 
-To start a local development server, run:
+* Search for countries
+* View country details
+* Check weather information for the capital city
+
+This project demonstrates the use of Angular fundamentals, REST APIs, routing, and component-based architecture.
+
+---
+
+## 🚀 Features
+
+* 🔍 Search countries by name
+* 🌐 Display country list with flags and regions
+* 📄 View detailed country information
+* 🌦 Fetch real-time weather for capital cities
+* 🔄 Routing between list and detail pages
+* ⚡ Responsive and clean UI
+
+---
+
+## 🛠 Technologies Used
+
+* Angular (Standalone Components)
+* TypeScript
+* HTML & CSS
+* REST APIs
+
+---
+
+## 🌐 APIs Used
+
+* Countries API: https://restcountries.com
+* Weather API: https://openweathermap.org
+
+---
+
+## 📂 Project Structure
+
+```
+src/app/
+│
+├── components/
+│   ├── country-list/
+│   └── country-detail/
+│
+├── services/
+│   ├── country.ts
+│   └── weather.ts
+│
+├── app.routes.ts
+├── app.config.ts
+```
+
+---
+
+## ⚙️ Setup Instructions
+
+1. Install dependencies:
+
+```bash
+npm install
+```
+
+2. Run the application:
 
 ```bash
 ng serve
 ```
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+3. Open browser:
 
-## Code scaffolding
-
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
-
-```bash
-ng generate component component-name
+```
+http://localhost:4200
 ```
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+---
 
-```bash
-ng generate --help
+## 🔑 Important Note
+
+To fetch weather data, you need an API key from OpenWeather:
+
+1. Go to: https://openweathermap.org/api
+2. Sign up and generate API key
+3. Add your key in:
+
+```ts
+src/app/services/weather.ts
 ```
 
-## Building
-
-To build the project run:
-
-```bash
-ng build
+```ts
+private apiKey = 'YOUR_API_KEY';
 ```
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
+---
 
-## Running unit tests
+## 📸 Screens
 
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
+* Country List Page
+* Country Detail Page with Weather
 
-```bash
-ng test
-```
+---
 
-## Running end-to-end tests
+## 🎯 Learning Outcomes
 
-For end-to-end (e2e) testing, run:
+* Angular component architecture
+* Routing and navigation
+* API integration using HttpClient
+* Handling asynchronous data
+* UI design with CSS
 
-```bash
-ng e2e
-```
+---
 
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
+## 💡 Future Enhancements
 
-## Additional Resources
+* ⭐ Add favorites feature
+* 🌙 Dark mode
+* ⏳ Loading spinner
+* 📱 Mobile responsiveness improvements
 
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+---
+
+## ✅ Status
+
+✔ Completed
+✔ Fully functional
+✔ Ready for submission
+
+---
+
+## 👨‍💻 Author
+
+Adithya Bheema
