@@ -16,14 +16,14 @@
     <hr>
 
     <div *ngIf="weather; else weatherLoading">
-      <h3>🌦 Weather</h3>
-      <p><b>Temperature:</b> {{ weather.main.temp }} °C</p>
-      <p><b>Condition:</b> {{ weather.weather[0].description }}</p>
-    </div>
+  <h3>🌦 Weather</h3>
+  <p>🌡 {{ weather.main.temp }} °C</p>
+  <p>☁ {{ weather.weather[0].description }}</p>
+</div>
 
-    <ng-template #weatherLoading>
-      <p>Loading weather...</p>
-    </ng-template>
+<ng-template #weatherLoading>
+  <p style="opacity:0.7;">Fetching live weather...</p>
+</ng-template>
 
   </div>
 
